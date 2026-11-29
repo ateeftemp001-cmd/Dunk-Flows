@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">OmniBot</string>
+    <string name="accessibility_service_description">Allows OmniBot to perform automated tap and hold gestures during gameplay.</string>
+    <string name="notification_channel_name">OmniBot Active Service</string>
+    <string name="notification_channel_desc">Keeps OmniBot screen capture and floating HUD active.</string>
+    <string name="notification_title">OmniBot Active</string>
+    <string name="notification_text">Screen capture and overlay controls are running.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "OmniBot",
+  "description": "Modular Android screen-vision and gesture automation bot with live overlay telemetry and Android 14+ MediaProjection compliance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
