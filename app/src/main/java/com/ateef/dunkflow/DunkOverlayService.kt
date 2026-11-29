@@ -470,14 +470,14 @@ class DunkOverlayService : Service() {
         val drawBtn = makeBtn("✍️ DRAW 1x", Color.parseColor("#0284C7"))
         drawBtn.setOnClickListener { triggerSingleShot() }
 
-        val marginBtn = makeBtn("💣 SAFE \${bombMargin.toInt()}", Color.parseColor("#7C3AED"))
+        val marginBtn = makeBtn("💣 SAFE ${bombMargin.toInt()}", Color.parseColor("#7C3AED"))
         marginBtn.setOnClickListener {
             bombMargin = when (bombMargin.toInt()) {
                 90 -> 108f
                 108 -> 130f
                 else -> 90f
             }
-            marginBtn.text = "💣 SAFE \${bombMargin.toInt()}"
+            marginBtn.text = "💣 SAFE ${bombMargin.toInt()}"
             hudCanvas.invalidate()
         }
 
